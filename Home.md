@@ -1,1 +1,1 @@
-Welcome to the hyak_mox wiki!
+Welcome to the seanb80.github.io wiki!
