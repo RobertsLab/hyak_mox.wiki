@@ -18,4 +18,4 @@ For the user:
 4. Click the "Subscribe >" button at the bottom of the page.
 5. Read the notice and click the "Finish" button.
 
-For two factor authentication, you can either sign up for Duo [here](https://identity.uw.edu/2fa/) and use your smart phone or request a security token [here](http://www.washington.edu/itconnect/service/authentication/). Duo is so much easier.
+For two factor authentication, you can either sign up for Duo [here](https://identity.uw.edu/2fa/) and use your smart phone or request a security token [here](http://www.washington.edu/itconnect/service/authentication/). Duo is much easier.
