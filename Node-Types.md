@@ -25,7 +25,7 @@ We're guaranteed one node allocation at any given time, some nodes count towards
 - Access to this node type is granted to all users of the Hyak (mox) system across the entire university.
 - A limited number of build nodes are available across all Hyak (mox) users, so there may be a wait to access a build node at times.
 
-Interactive Node
+### Interactive Node
 - Shell prompt looks like `[UNetID@nXXXX ~]$`. (```XXXX``` will actually be a number)
 - Enter Interactive node from Login node (specify time needed): `srun -p srlab -A srlab --time=h:mm:ss --pty /bin/bash`
 - For testing, short run/low power tasks, and experimentation
@@ -34,7 +34,7 @@ Interactive Node
 - <em>This node does not have internet connectivity.</em>
 - <em>Not</em> for compute power or time intensive tasks. Has file size/number limits.
 
-Execute Node
+### Execute Node
 - [Runs computing jobs submitted via an ```sbatch``` script.](https://github.com/RobertsLab/hyak_mox/wiki/Running-a-Job)
 - For execution of large tasks. The "heavy lifting" node.
 - No shell prompt
