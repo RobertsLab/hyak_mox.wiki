@@ -24,6 +24,9 @@ sbatch -p srlab -A srlab shell.script
 #SBATCH --time=<b>dd-hh:mm:ss</b>
 ## Memory per node
 #SBATCH --mem=<b>512</b>
+##turn on e-mail notification
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user=<b>your_email_address</b>
 ## Specify the working directory for this job
 #SBATCH --workdir=<b>/gscratch/srlab/path/to/your/desired/directory</b>
 </pre>
@@ -35,6 +38,8 @@ Bolded sections must be changed prior to execution.
 - `--time=`**`dd-hh:mm:ss`** is the "wall" time, or how long we are reserving the node for our use. This argument requires some consideration and knowledge about the program you're running prior to execution. Selecting too little wall time will cause the scheduler to kill your process mid-run when time runs out. Selecting too much time limits other's ability to use Hyak functions, but the scheduler releases a node upon program completion usually, so this is a secondary consideration.
 
 - `--mem=`**`512G`** specifies how much memory (RAM) to allocate to the process. We are allowed up to 512GB of RAM, but to be neighborly, it's good to select a number closer to your actual requirement. 
+
+- `--mail-user=`**`your_email_address`** Sends email to the supplied email address upon job completion.
 
 - `--workdir=`**`/gscratch/srlab/path/to/your/desired/directory`** indicates the working directory where output will be written, and how things will be referenced inside of the home node. Ideally this will be on the `/gscratch/srlab/` drive, but there's no requirement for this. See the [Data Storage & System Organization section of the wiki](https://github.com/RobertsLab/hyak_mox/wiki/Data-Storage-&-System-Organization) for more info.
 
