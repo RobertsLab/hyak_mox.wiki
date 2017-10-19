@@ -34,6 +34,7 @@ We're guaranteed one node allocation at any given time, some nodes count towards
 - <em>Cannot use Execute node while Interactive node is in use.</em>
 - <em>This node does not have internet connectivity.</em>
 - <em>Not</em> for compute power or time intensive tasks. Has file size/number limits.
+- When finished, exit an interactive node by typing ```exit``` and then press the ```Enter``` key.
 
 ### Execute Node
 - [Runs computing jobs submitted via an ```sbatch``` script.](https://github.com/RobertsLab/hyak_mox/wiki/Running-a-Job)
