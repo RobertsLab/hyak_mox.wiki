@@ -1,16 +1,9 @@
 ```
 $/gscratch/srlab/programs 
-argparse	    gcc		       pecan	       setuptools-36.0.1
-argparse-1.4.0	    get-pip.py	       perl	       signalp-4.1
-bowtie2-2.1.0	    git-sym	       picard-2.9.1    smrtanalysis_2.3.0.140936.run
-bwa-0.7.15	    hmmer-3.1b2        pilon	       snap
-canu		    last-852	       pitchfork       SOAPdenovo2
-celera		    Metassembler       platanus_1.2.4  sqlite
-decorator-4.0.11    minimap	       pyScaf	       SSPACE-LongRead_v1-1
-FastaIndex	    mummer	       quast-4.5       SSPACE-STANDARD-3.0_linux-x86_64
-FastQC		    MUMmer3.23	       racon	       tmhmm-2.0c
-fastqc_v0.11.5.zip  ncbi-blast-2.6.0+  redundans       transdecoder
-gapcloser-1.12	    networkx-1.11      resources       Trimmomatic-0.36
-GARM_v0.7.5	    networkx2	       samtools-1.4    trinity
-GATK		    PBSuite	       scripts	       trinotate
+argparse	decorator-4.0.11    GATK	 MaSuRCA-3.2.3	    networkx-1.11  pilon	   redundans	      smrtanalysis_2.3.0.140936.run	tmhmm-2.0c
+argparse-1.4.0	FastaIndex	    gcc		 Metassembler	    networkx2	   pitchfork	   resources	      snap				transdecoder
+bowtie2-2.1.0	FastQC		    get-pip.py	 minimap	    PBSuite	   platanus_1.2.4  samtools-1.4       SOAPdenovo2			Trimmomatic-0.36
+bwa-0.7.15	fastqc_v0.11.5.zip  git-sym	 mummer		    pecan	   pyScaf	   scripts	      sqlite				trinity
+canu		gapcloser-1.12	    hmmer-3.1b2  MUMmer3.23	    perl	   quast-4.5	   setuptools-36.0.1  SSPACE-LongRead_v1-1		trinotate
+celera		GARM_v0.7.5	    last-852	 ncbi-blast-2.6.0+  picard-2.9.1   racon	   signalp-4.1	      SSPACE-STANDARD-3.0_linux-x86_64
 ```
