@@ -24,6 +24,7 @@ We're guaranteed one node allocation at any given time, some nodes count towards
 - <em>Not</em> for compute power intensive tasks.
 - Access to this node type is granted to all users of the Hyak (mox) system across the entire university.
 - A limited number of build nodes are available across all Hyak (mox) users, so there may be a wait to access a build node at times.
+- When finished, exit a build node by typing ```exit``` and then press the ```Enter``` key.
 
 ### Interactive Node
 - Shell prompt looks like `[UNetID@nXXXX ~]$`. (```XXXX``` will actually be a number)
