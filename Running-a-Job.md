@@ -54,7 +54,8 @@ The script below (named `Plat_Illu_Run2.sh`) specifies a job called "Oly_Platanu
 
 The actual jobs that follow the ```sbatch``` header loads the Anaconda module (which is used to load a Python environment), makes a new directory in ```/scr/srlab/seanb80/plat_illu_tmp```, runs the ```platanus``` program on a set of files, and then runs the ```redundans``` programm on a set of files.
 
-To run the script below, one would enter the following in a login node: ```sbatch -p srlab -A srlab Plat_Illu_Run2.sh````
+To run the script below, one would enter the following in a login node: 
+```sbatch -p srlab -A srlab Plat_Illu_Run2.sh```
 
 ```
 #!/bin/bash
