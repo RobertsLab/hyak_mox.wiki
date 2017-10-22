@@ -30,6 +30,3 @@ Last login: Thu Jun  8 14:59:10 2017 from d-173-250-161-130.dhcp4.washington.edu
 
 [seanb80@mox2 ~]$ 
 ```
-
-#### Pro Tip!
-You can bypass two-factor authentication by using SSH keys! See [this example for making and copying SSH keys](https://github.com/RobertsLab/code/blob/master/remote_connections.md#set-up-ssh-keys-for-more-secure-ssh-to-hummingbirdterminal).
