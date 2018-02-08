@@ -76,10 +76,51 @@ JobId=32779 JobName=bash
 ---
 ### View CPU and Memory Loads on Node
 
+There are two ways to see activity. Using `sstat` [the Slurm Workload Manager](https://slurm.schedmd.com/sstat.html) or `top`. 
+
+For either I suggest starting to find details of your job:
+```
+[sr320@mox2 ~]$ squeue | grep srlab
+            130588     srlab supernov    sr320  R 2-08:29:31      1 n2211
+```
+
+Then using the job ID 
+
+```
+[sr320@mox2 ~]$ sstat -j 130588.batch 
+       JobID  MaxVMSize  MaxVMSizeNode  MaxVMSizeTask  AveVMSize     MaxRSS MaxRSSNode MaxRSSTask     AveRSS MaxPages MaxPagesNode   MaxPagesTask   AvePages     MinCPU MinCPUNode MinCPUTask     AveCPU   NTasks AveCPUFreq ReqCPUFreqMin ReqCPUFreqMax ReqCPUFreqGov ConsumedEnergy  MaxDiskRead MaxDiskReadNode MaxDiskReadTask  AveDiskRead MaxDiskWrite MaxDiskWriteNode MaxDiskWriteTask AveDiskWrite 
+------------ ---------- -------------- -------------- ---------- ---------- ---------- ---------- ---------- -------- ------------ -------------- ---------- ---------- ---------- ---------- ---------- -------- ---------- ------------- ------------- ------------- -------------- ------------ --------------- --------------- ------------ ------------ ---------------- ---------------- ------------ 
+130588.batch 378173576K          n2211              0 255186652K 297379616K      n2211          0 188699776K        0        n2211              0          0 6-21:36:24      n2211          0 1-12:27:15        1     27.00M       Unknown       Unknown       Unknown              0 75974159.15M           n2211               0 75974159.15M  3421658.12M            n2211                0  3421658.12M 
+[sr320@mox2 ~]$ 
+```
+Yes it is ugly and for the most part not valuable.
+
+You could trim down, 
+
+```
+[sr320@mox2 ~]$ sstat --format=AveCPU,AveCPUFreq,ReqCPUFreq,MaxVMSize,AveVMSize,MinCPU,NTasks,MaxRSSNode -j 130588.batch 
+    AveCPU AveCPUFreq ReqCPUFreq  MaxVMSize  AveVMSize     MinCPU   NTasks MaxRSSNode 
+---------- ---------- ---------- ---------- ---------- ---------- -------- ---------- 
+1-13:07:49     14.99M    Unknown 378173576K 255188704K 6-21:36:24        1      n2211 
+```
+
+Now for what works! 
+
+Using the node ID from above.
+
+```
+ssh -t n2211 top
+```
+<img src='https://d.pr/i/EtjyAv+'>
 
 
+But you can simplify
 
+```
+ssh -t n2211 top -u sr320 | grep 8742
+```
 
+Just remember to Control 'C' when you are done as this program is running on the node. 
 
 ---
 
