@@ -17,7 +17,7 @@ We're guaranteed one node allocation at any given time, some nodes count towards
 - <em>Not</em> for running programs, program compiling, or other time/compute power intensive tasks.  
 
 ### Build Node
-- Enter Build node from Login node (specify time needed): `srun -p build --time=h:mm:ss --pty /bin/bash` 
+- Enter Build node from Login node (specify time needed): `srun -p build --time=2:00:00 --mem=100G --pty /bin/bash` 
 - Shell prompt looks like `[UWNetID@nXXXX ~]$`. (```XXXX``` will actually be a number)
 - For downloading and compiling software from external sources
 - This node has internet connectivity 
