@@ -28,7 +28,7 @@ We're guaranteed one node allocation at any given time, some nodes count towards
 
 ### Interactive Node
 - Shell prompt looks like `[UNetID@nXXXX ~]$`. (```XXXX``` will actually be a number)
-- Enter Interactive node from Login node (specify time needed): `srun -p srlab -A srlab --time=h:mm:ss --pty /bin/bash`
+- Enter Interactive node from Login node (specify time needed): `srun -p srlab -A srlab --time=h:mm:ss --mem=100G --pty /bin/bash`
 - For testing, short run/low power tasks, and experimentation
 - Access to this node type is limited to the Roberts Lab group, but is limited to a single group member at one time.
 - <em>Cannot use Execute node while Interactive node is in use.</em>
