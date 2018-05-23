@@ -18,8 +18,8 @@ sbatch -p srlab -A srlab shell.script
 #SBATCH --account=srlab
 #SBATCH --partition=srlab
 ## Resources
-## Nodes (We only get 1, so this is fixed)
-#SBATCH --nodes=1   
+## Nodes 
+#SBATCH --nodes=<b>n</b>   
 ## Walltime (days-hours:minutes:seconds format)
 #SBATCH --time=<b>dd-hh:mm:ss</b>
 ## Memory per node
@@ -33,11 +33,13 @@ sbatch -p srlab -A srlab shell.script
 
 Bolded sections must be changed prior to execution. 
 
-- `job-name=`**`myjob`** is just an identifier for the system. It's what shows up in `scontrol` and `squeue` calls.  
+- `--job-name=`**`myjob`** is just an identifier for the system. It's what shows up in `scontrol` and `squeue` calls.  
+
+- `--nodes=`<b>`n`</b> Replace `n` with the number of nodes (maximum 2).
 
 - `--time=`**`dd-hh:mm:ss`** is the "wall" time, or how long we are reserving the node for our use. This argument requires some consideration and knowledge about the program you're running prior to execution. Selecting too little wall time will cause the scheduler to kill your process mid-run when time runs out. Selecting too much time limits other's ability to use Hyak functions, but the scheduler releases a node upon program completion usually, so this is a secondary consideration.
 
-- `--mem=`**`500G`** specifies how much memory (RAM) to allocate to the process. We are allowed up to 512GB of RAM, but to be neighborly, it's good to select a number closer to your actual requirement. 
+- `--mem=`**`500G`** specifies how much memory (RAM) to allocate to the process. We have two nodes with two different amounts of RAM: 512GB and 128GB. The amount entered will determine which node is assigned to your job. E.g. if two jobs are submitted that request >128GB RAM, then the jobs will be run sequentially, in the order they were submitted, because there is only one node that has >128GB of RAM.
 
 - `--mail-user=`**`your_email_address`** Sends email to the supplied email address upon job completion.
 
@@ -50,7 +52,9 @@ This section contains the commands you want executed. You can treat it like the 
 
 ## Full Example script
 
-The script below (named `Plat_Illu_Run2.sh`) specifies a job called "Oly_Platanus_Illu" and requests 720hrs of computing time, using 500G of RAM. 
+The script below (named `Plat_Illu_Run2.sh`) specifies a job called "Oly_Platanus_Illu" and requests a single node,  720hrs of computing time, using 500G of RAM. 
+
+_NOTE: Since only a single node is requested, another job could be submitted and run simultaneously on our other node, but the job would have to request <=128GB of RAM (the max on the available node)._
 
 The actual jobs that follow the ```sbatch``` header loads the Anaconda module (which is used to load a Python environment), makes a new directory in ```/scr/srlab/seanb80/plat_illu_tmp```, runs the ```platanus``` program on a set of files, and then runs the ```redundans``` programm on a set of files.
 
