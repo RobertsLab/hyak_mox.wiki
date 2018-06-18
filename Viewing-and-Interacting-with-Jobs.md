@@ -121,6 +121,17 @@ ssh -t n2211 top -u sr320 | grep 8742
 ```
 
 Just remember to Control 'C' when you are done as this program is running on the node. 
+---
+### Memory only
+
+`free`
+```
+[sr320@mox1 jobs]$ ssh -t n2221 free -g
+              total        used        free      shared  buff/cache   available
+Mem:            251           6         241           2           3         241
+Swap:            11           0          11
+```
+
 
 ---
 
