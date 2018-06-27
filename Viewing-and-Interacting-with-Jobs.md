@@ -120,7 +120,10 @@ But you can simplify
 ssh -t n2211 top -u sr320 | grep 8742
 ```
 
-Just remember to Control 'C' when you are done as this program is running on the node. 
+_Just remember to Control 'C' when you are done as this program is running on the node._ 
+
+
+
 ---
 ### Memory only
 
