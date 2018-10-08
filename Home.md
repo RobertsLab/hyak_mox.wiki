@@ -6,6 +6,8 @@ Use the "Pages" on the right side of this page to find out more.
 
 ### New users should read the following:
 
+1. [Sign up for Hyak/Mox mailing list](https://mailman1.u.washington.edu/mailman/listinfo/hyak-users)
+
 1. [Adding a User](https://github.com/RobertsLab/hyak_mox/wiki/Adding-a-User)
 
 2. [Node Types](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types)
