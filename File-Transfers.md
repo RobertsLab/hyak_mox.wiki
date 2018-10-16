@@ -18,6 +18,6 @@ Navigate to the directory immediately above the one which you are interested in 
 
 - ```rsync --archive --progress --verbose username@remote_computer_IP:/path/to/remote/directory/path/to/remote/file /path/to/mox/directory```
 
-#### Copy entire folder to Mox:
+#### Copy entire folder to Mox (it is important to make sure there is _no_ ```/``` at the end of the remote path):
 
-- ```rsync --archive --progress --relative --verbose username@remote_computer_IP:/path/to/remote/directory/path/to/remote/directory /path/to/mox/directory```
+- ```rsync --archive --progress --verbose username@remote_computer_IP:/path/to/remote/directory/path/to/remote/directory /path/to/mox/directory```
