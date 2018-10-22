@@ -14,7 +14,7 @@ For two factor authentication, you can either sign up for Duo [here](https://ide
 
 For the Technical contact: 
 
-1. Proceed to the UW-IT Groups Service.
+1. Proceed to the [UW-IT Groups Service](https://groups.uw.edu/).
 2. Click the "Find my groups" link in the "Find groups" section.
 3. In the search results section, there should be a link u_hyak_srlab. Cluck it
 4. It will bring up a description of your group. Click the "Membership" link.
