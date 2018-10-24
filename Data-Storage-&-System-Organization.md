@@ -18,4 +18,10 @@
 
 ---
 ### Suggest User Organization
-You cshou
+You should be aware of storage limits above, but here is a suggestion of how to organize your files.
+
+In our group-specific storage (`/gscratch/srlab/your_uw_id`) create subdirectories:
+- `jobs` where job scripts live. These could be named based on date. For example Steven used `MMDD-HHMM.sh` format.
+- `data` data you are acting on.
+- `analyses` where output goes. Steven used MMDD naming structure. This is where he points to a working directory in header.
+- `blastdb` where blast databases live.
