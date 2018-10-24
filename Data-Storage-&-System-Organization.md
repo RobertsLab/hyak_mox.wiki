@@ -17,11 +17,17 @@
 - To see space and file utilization: `mmlsquota -j scrubbed gscratch --block-size G`
 
 ---
-### Suggest User Organization
+### Suggested User Organization
 You should be aware of storage limits above, but here is a suggestion of how to organize your files.
 
-In our group-specific storage (`/gscratch/srlab/your_uw_id`) create subdirectories:
-- `jobs` where job scripts live. These could be named based on date. For example Steven used `MMDD-HHMM.sh` format.
+In our **group-specific storage** (`/gscratch/srlab/your_uw_id`) create subdirectories:
+- `jobs` where job scripts live. These could be named based on date. For example Steven uses `MMDD-HHMM.sh` format.
 - `data` data you are acting on.
-- `analyses` where output goes. Steven used MMDD naming structure. This is where he points to a working directory in header.
+- `analyses` where output goes. Steven uses MMDD subdirectory naming structure. This is where he points to a working directory in job script header.
 - `blastdb` where blast databases live.
+
+If you have _a lot_ of data to analyze or your output will be _big_ you will need to use the **temporary storage**. Just be aware of the 30 day limit. For this you could have two subdirectories in (`/gscratch/scrubbed/your_uw_id`)...
+- `analyses` where output goes.
+- `data` data you are acting on.
+
+For both, Steven uses MMDD subdirectory structure.
