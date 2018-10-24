@@ -26,7 +26,7 @@ In our **group-specific storage** (`/gscratch/srlab/your_uw_id`) create subdirec
 - `analyses` where output goes. Steven uses MMDD subdirectory naming structure. This is where he points to a working directory in job script header.
 - `blastdb` where blast databases live.
 
-If you have _a lot_ of data to analyze or your output will be _big_ you will need to use the **temporary storage**. Just be aware of the 30 day limit. For this you could have two subdirectories in (`/gscratch/scrubbed/your_uw_id`)...
+If you have _a lot_ of data to analyze or your output will be _big_ (or thousands of files) you will need to use the **temporary storage**. Roughly 500GB of input or output would qualify for using this space. Of course this will always depend on our free space in **group-specific storage**. Just be aware of the 30 day limit. For this you could have two subdirectories in (`/gscratch/scrubbed/your_uw_id`)...
 - `analyses` where output goes.
 - `data` data you are acting on.
 
