@@ -28,7 +28,7 @@ sbatch -p srlab -A srlab shell.script
 #SBATCH --mail-type=ALL
 #SBATCH --mail-user=<b>your_email_address</b>
 ## Specify the working directory for this job
-#SBATCH --workdir=<b>/gscratch/srlab/path/to/your/desired/directory</b>
+#SBATCH --chdir=<b>/gscratch/srlab/path/to/your/desired/directory</b>
 </pre>
 
 Bolded sections must be changed prior to execution. 
@@ -43,7 +43,7 @@ Bolded sections must be changed prior to execution.
 
 - `--mail-user=`**`your_email_address`** Sends email to the supplied email address upon job completion.
 
-- `--workdir=`**`/gscratch/srlab/path/to/your/desired/directory`** indicates the working directory where output will be written, and how things will be referenced inside of the home node. Ideally this will be on the `/gscratch/srlab/` drive, but there's no requirement for this. See the [Data Storage & System Organization section of the wiki](https://github.com/RobertsLab/hyak_mox/wiki/Data-Storage-&-System-Organization) for more info.
+- `--chdir=`**`/gscratch/srlab/path/to/your/desired/directory`** indicates the working directory where output will be written, and how things will be referenced inside of the home node. Ideally this will be on the `/gscratch/srlab/` drive, but there's no requirement for this. See the [Data Storage & System Organization section of the wiki](https://github.com/RobertsLab/hyak_mox/wiki/Data-Storage-&-System-Organization) for more info.
 
 ## The Execute portion
 
@@ -73,7 +73,7 @@ To run the script below, one would enter the following in a login node:
 ## Memory per node
 #SBATCH --mem=500G
 ## Specify the working directory for this job
-#SBATCH --workdir=/gscratch/srlab/data/Oly_Plat_Illu2/
+#SBATCH --chdir=/gscratch/srlab/data/Oly_Plat_Illu2/
 
 module load anaconda2_4.3.1
 
