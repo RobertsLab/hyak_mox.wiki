@@ -17,9 +17,6 @@ sbatch -p srlab -A srlab shell.script
 ## Allocation Definition 
 #SBATCH --account=srlab
 #SBATCH --partition=srlab
-## Resources
-## CPU request
-#SBATCH --constraint="skylake"
 ## Nodes 
 #SBATCH --nodes=<b>n</b>   
 ## Walltime (days-hours:minutes:seconds format)
