@@ -23,3 +23,14 @@ To add this directory (and it's programs) to your system $PATH, type the followi
 ```printf "%s\n%s" "# Append bioinformatics stuff to PATH" "PATH=/gscratch/srlab/programs/bin:\$PATH" >> ~/.bash_profile```
 
 <em>To make the above command active, type ```bash``` at the command prompt (you only need to do this one time; your changes will be loaded each time you login).</em>
+
+---
+
+You should also add our custom modules directory to your `~/.bashrc` file. Modules are useful for certain software that has specific $PATH requirements. See the modules directory for more info on what custom modules are available (`/gscratch/srlab/programs/modules`).
+
+```
+printf "\n%s\n%s\n%s" "# Prepend custom modules to system ${MODULEPATH}" "MODULEPATH=/gscratch/srlab/programs/modules:${MODULEPATH}" "export MODULEPATH" \
+>> ~/.bashrc
+```
+
+<em>To make the above command active, type ```bash``` at the command prompt (you only need to do this one time; your changes will be loaded each time you login).</em>
