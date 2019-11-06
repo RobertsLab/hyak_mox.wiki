@@ -23,14 +23,16 @@ sbatch -p srlab -A srlab shell.script
 #SBATCH --time=<b>dd-hh:mm:ss</b>
 ## Memory per node
 #SBATCH --mem=<b>500G</b>
+## Number of cores per node
+#SBATCH --ntasks-per-node=28
 ##turn on e-mail notification
 #SBATCH --mail-type=ALL
-#SBATCH --mail-user=<b>your_email_address</b>
+#SBATCH --mail-user=$USER
 ## Specify the working directory for this job
 #SBATCH --chdir=<b>/gscratch/srlab/path/to/your/desired/directory</b>
 </pre>
 
-Bolded sections must be changed prior to execution. 
+<b>Bolded sections must be changed prior to execution.</b> 
 
 - `--job-name=`**`myjob`** is just an identifier for the system. It's what shows up in `scontrol` and `squeue` calls.  
 
