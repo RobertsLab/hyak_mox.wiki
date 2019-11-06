@@ -3,7 +3,7 @@
 `sbatch` can be run from a login node with the command
  `
 ```
-sbatch -p srlab -A srlab shell.script
+sbatch shell.script
 ```
 
 `sbatch` requires a shell script to function, with two main parts, the header and the execute portion.
