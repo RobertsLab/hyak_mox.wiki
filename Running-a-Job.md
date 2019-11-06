@@ -1,4 +1,4 @@
-`sbatch` is the main execution command for the job scheduler ([slurm](https://slurm.schedmd.com/overview.html)). It spools up an execute node for long term or compute intensive tasks such as assemblies, blasts, or other things of that nature. 
+`sbatch` is the main execution command for the job scheduler ([slurm](https://slurm.schedmd.com/overview.html)). It spools up an execute node for long term or compute intensive tasks such as assemblies, blasts, or other things of that nature.
 
 `sbatch` can be run from a login node with the command
  `
@@ -8,16 +8,16 @@ sbatch -p srlab -A srlab shell.script
 
 `sbatch` requires a shell script to function, with two main parts, the header and the execute portion.
 
-## The Header 
+## The Header
 
 <pre>
 #!/bin/bash
 ## Job Name
 #SBATCH --job-name=<b>myjob</b>
-## Allocation Definition 
+## Allocation Definition
 #SBATCH --account=srlab
 #SBATCH --partition=srlab
-## Nodes 
+## Nodes
 #SBATCH --nodes=<b>n</b>   
 ## Walltime (days-hours:minutes:seconds format)
 #SBATCH --time=<b>dd-hh:mm:ss</b>
@@ -32,7 +32,7 @@ sbatch -p srlab -A srlab shell.script
 #SBATCH --chdir=<b>/gscratch/srlab/path/to/your/desired/directory</b>
 </pre>
 
-<b>Bolded sections must be changed prior to execution.</b> 
+<b>Bolded sections must be changed prior to execution.</b>
 
 - `--job-name=`**`myjob`** is just an identifier for the system. It's what shows up in `scontrol` and `squeue` calls.  
 
@@ -41,8 +41,6 @@ sbatch -p srlab -A srlab shell.script
 - `--time=`**`dd-hh:mm:ss`** is the "wall" time, or how long we are reserving the node for our use. This argument requires some consideration and knowledge about the program you're running prior to execution. Selecting too little wall time will cause the scheduler to kill your process mid-run when time runs out. Selecting too much time limits other's ability to use Hyak functions, but the scheduler releases a node upon program completion usually, so this is a secondary consideration.
 
 - `--mem=`**`500G`** specifies how much memory (RAM) to allocate to the process. We have two nodes with two different amounts of RAM: 512GB and 128GB. The amount entered will determine which node is assigned to your job. E.g. if two jobs are submitted that request >128GB RAM, then the jobs will be run sequentially, in the order they were submitted, because there is only one node that has >128GB of RAM.
-
-- `--mail-user=`**`your_email_address`** Sends email to the supplied email address upon job completion.
 
 - `--chdir=`**`/gscratch/srlab/path/to/your/desired/directory`** indicates the working directory where output will be written, and how things will be referenced inside of the home node. Ideally this will be on the `/gscratch/srlab/` drive, but there's no requirement for this. See the [Data Storage & System Organization section of the wiki](https://github.com/RobertsLab/hyak_mox/wiki/Data-Storage-&-System-Organization) for more info.
 
@@ -53,13 +51,13 @@ This section contains the commands you want executed. You can treat it like the 
 
 ## Full Example script
 
-The script below (named `Plat_Illu_Run2.sh`) specifies a job called "Oly_Platanus_Illu" and requests a single node,  720hrs of computing time, using 500G of RAM. 
+The script below (named `Plat_Illu_Run2.sh`) specifies a job called "Oly_Platanus_Illu" and requests a single node,  720hrs of computing time, using 500G of RAM.
 
 _NOTE: Since only a single node is requested, another job could be submitted and run simultaneously on our other node, but the job would have to request <=128GB of RAM (the max on the available node)._
 
 The actual jobs that follow the ```sbatch``` header loads the Anaconda module (which is used to load a Python environment), makes a new directory in ```/scr/srlab/seanb80/plat_illu_tmp```, runs the ```platanus``` program on a set of files, and then runs the ```redundans``` programm on a set of files.
 
-To run the script below, one would enter the following in a login node: 
+To run the script below, one would enter the following in a login node:
 ```sbatch -p srlab -A srlab Plat_Illu_Run2.sh```
 
 ```
