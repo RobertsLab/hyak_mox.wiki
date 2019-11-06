@@ -23,8 +23,6 @@ sbatch shell.script
 #SBATCH --time=<b>dd-hh:mm:ss</b>
 ## Memory per node
 #SBATCH --mem=<b>500G</b>
-## Number of cores per node
-#SBATCH --ntasks-per-node=28
 ##turn on e-mail notification
 #SBATCH --mail-type=ALL
 #SBATCH --mail-user=$USER
