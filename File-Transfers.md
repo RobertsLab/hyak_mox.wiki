@@ -16,7 +16,7 @@ Navigate to the directory immediately above the one which you are interested in 
 
 #### Copy files from Mox:
 
-- ```rsync --archive --progress --verbose username@mox_IP:/path/to/mox/directory /path/to/local/directory```
+- ```rsync --archive --progress --verbose username@mox_IP:/path/to/mox/file /path/to/local/directory```
 
 
 ---
