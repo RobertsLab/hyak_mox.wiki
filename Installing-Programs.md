@@ -32,13 +32,12 @@ R_LIBS_USER=/gscratch/srlab/${USER}/R_libs" > ~/.Renviron`
 
 3. Confirm success:
 
-  ```
-	# Load R module
-  module load r_3.6.0
+  ```shell
+	# Start R
+  /gscratch/srlab/programs/R-3.6.2/bin/R
 	```
-  ```
-	# Start R and check library paths
-	R
+  ```R
+	# Check library paths
 .libPaths()
   ```
 
@@ -46,5 +45,5 @@ R_LIBS_USER=/gscratch/srlab/${USER}/R_libs" > ~/.Renviron`
 
 		```R
     [1] "/gscratch/srlab/sam/R_libs"          
-    [2] "/gscratch/sw/R-3.6.0/lib64/R/library"
+    [2] "/gscratch/srlab/programs/R-3.6.2/library"
     ```
