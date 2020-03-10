@@ -20,7 +20,7 @@ This directory  contains symlinks (i.e. shortcuts) to various programs and will 
 
 To add this directory (and it's programs) to your system $PATH, type the following in your Mox login node command prompt:
 
-```printf "%s\n%s" "# Append bioinformatics stuff to PATH" "PATH=/gscratch/srlab/programs/bin:\$PATH" >> ~/.bash_profile```
+```printf "%s\n%s" "# Prepend bioinformatics stuff to PATH" "PATH=/gscratch/srlab/programs/bin:$PATH" >> ~/.bash_profile```
 
 <em>To make the above command active, type ```bash``` at the command prompt (you only need to do this one time; your changes will be loaded each time you login).</em>
 
