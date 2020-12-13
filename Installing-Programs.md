@@ -33,17 +33,18 @@ R_LIBS_USER=/gscratch/srlab/${USER}/R_libs" > ~/.Renviron`
 3. Confirm success:
 
   ```shell
-	# Start R
+  # Start R
   /gscratch/srlab/programs/R-3.6.2/bin/R
-	```
+  ```
+
   ```R
-	# Check library paths
-.libPaths()
+  # Check library paths
+  .libPaths()
   ```
 
   - The output should look something like this:
 
-		```R
+    ```R
     [1] "/gscratch/srlab/sam/R_libs"          
     [2] "/gscratch/srlab/programs/R-3.6.2/library"
     ```
